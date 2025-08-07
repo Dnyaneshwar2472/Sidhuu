@@ -1,0 +1,251 @@
+/* Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.birthday-card {
+  width: 90%;
+  max-width: 1000px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.birthday-title {
+  font-family: "Pacifico", cursive;
+  color: #ff6b6b;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Typewriter Effect */
+.typewriter-container {
+  margin: 20px auto;
+  font-size: 1.2rem;
+  border-right: 3px solid #ff6b6b;
+  white-space: nowrap;
+  overflow: hidden;
+  max-width: 80%;
+  animation: blinkCursor 0.75s step-end infinite;
+}
+
+@keyframes blinkCursor {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #ff6b6b;
+  }
+}
+
+/* Memories Grid */
+.memories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.memory {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  aspect-ratio: 1 / 1;
+}
+
+.memory:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.memory img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.memory:hover img {
+  transform: scale(1.1);
+}
+
+.memory-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.memory:hover .memory-overlay {
+  transform: translateY(0);
+}
+
+/* Celebrate Button */
+#celebrate-btn {
+  background: linear-gradient(45deg, #ff6b6b, #ffa3a3);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+  margin-top: 20px;
+}
+
+#celebrate-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.6);
+}
+
+#celebrate-btn:active {
+  transform: translateY(1px);
+}
+#music-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 100;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+#music-toggle:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: scale(1.1);
+}
+/* For the 4-image layout */
+.memories-grid.compact {
+  grid-template-columns: 1fr 1fr !important;
+  grid-template-rows: 1fr 1fr !important;
+}
+
+/* Show All button */
+#show-all-btn {
+  background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+  margin: 20px auto;
+  display: block;
+}
+
+#show-all-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.6);
+}
+.memories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+/* Individual Memory Images */
+.memory {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+/* Zoom Effect */
+.memory-zoom {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+
+/* Responsive Typography */
+#typed-text {
+  text-align: center;
+  font-size: 1.4rem;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* Celebrate Button */
+#celebrate-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background-color: #ff6b6b;
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#celebrate-btn:hover {
+  background-color: #e65c5c;
+}
+
+/* Music Toggle Button */
+#music-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 14px;
+  background: #222;
+  color: #fff;
+  border-radius: 30px;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  z-index: 999;
+}
+
+/* Responsive for smaller phones */
+@media (max-width: 480px) {
+  #typed-text {
+    font-size: 1.2rem;
+  }
+
+  #celebrate-btn {
+    width: 90%;
+    font-size: 1rem;
+  }
+
+  .memory {
+    border-radius: 10px;
+  }
+}

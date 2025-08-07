@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Happy Birthday! | Our Memories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Add this near the top of your body -->
+    <audio id="birthdaySong" loop autoplay>
+      <source src="./audio.mp3" type="audio/mpeg" />
+      Your browser does not support audio.
+    </audio>
+
+    <!-- Add this button somewhere in your birthday-card div -->
+
+    <div class="birthday-card">
+      <h1 class="birthday-title">
+        Happy Birthday, <span id="friend-name">SHADOW</span>!
+      </h1>
+
+      <div class="typewriter-container">
+        <p id="typed-text"></p>
+      </div>
+
+      <div class="memories-grid">
+        <!-- Memory 1 -->
+        <div class="memory" data-memory="1">
+          <img src="./1.jpg" alt="Our Memory 1" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 1</p>
+          </div>
+        </div>
+
+        <!-- Repeat for 6 more memories -->
+        <div class="memory" data-memory="2">
+          <img src="./2.jpg" alt="Our Memory 2" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 2</p>
+          </div>
+        </div>
+        <!-- Memory 3-->
+        <div class="memory" data-memory="3">
+          <img src="./3.jpg" alt="Our Memory 3" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 3</p>
+          </div>
+        </div>
+        <!-- Memory 4 -->
+        <div class="memory" data-memory="4">
+          <img src="./4.jpg" alt="Our Memory 4" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 4</p>
+          </div>
+        </div>
+        <!-- Memory 5 -->
+        <div class="memory" data-memory="5">
+          <img src="./5.jpg" alt="Our Memory 5" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 5</p>
+          </div>
+        </div>
+        <!-- Memory 6 -->
+        <div class="memory" data-memory="6">
+          <img src="./6.jpg" alt="Our Memory 6" />
+          <div class="memory-overlay">
+            <p>Caption for Memory 6</p>
+          </div>
+        </div>
+        <!-- Memory 7 -->
+      </div>
+      <button id="music-toggle">🔊 Music On</button>
+
+      <button id="celebrate-btn">Click for Birthday Surprise!</button>
+    </div>
+
+    <!-- Confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+    <script src="./script.js">
+      // JavaScript will go here
+    </script>
+  </body>
+</html>
